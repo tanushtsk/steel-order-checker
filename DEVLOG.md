@@ -1,0 +1,7 @@
+  
+  ## 2026-12-19
+  - Did: Follow-up talk with the sales manager (my father). The current system already lists every product that matches the specs typed in. Weight fills in automatically; price and quantity are typed by hand. Rescoped the project around the real mistake: picking the wrong item from a list of similar ones (for example, a pipe at 3.5 kg per piece picked instead of one at 4 kg, repeated across a large order). Dropped the weight check, because the weight comes from the same table it would be checked against. Set up Git and GitHub and pushed the first commit.
+  - Stuck on / broke: I can't ask him more questions for now, so field names, units, product families and minimum price rules will be my own assumptions, written down in the README.
+  - Learned: My first idea (check the weight) would have caught almost nothing. Asking *how* the mistake happens moved the main check to spec matching, with three outcomes: match, mismatch, can't tell.
+  - Next: Write the Assumptions section in the README, then look at public pipe dimension and weight charts.
+
