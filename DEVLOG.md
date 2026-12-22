@@ -5,3 +5,8 @@
   - Learned: My first idea (check the weight) would have caught almost nothing. Asking *how* the mistake happens moved the main check to spec matching, with three outcomes: match, mismatch, can't tell.
   - Next: Write the Assumptions section in the README, then look at public pipe dimension and weight charts.
 
+  ## 2026-12-22
+  - Did: Finished learning Git basics. 
+  - Stuck on / broke: Git add failed because I left out ".md". I used git commit without "-m" and it opened Vim which I couldn't exit.
+  - Learned: Git basics, how to commit and push changes. And to press "Esc" to exit typing and ":wq (write quit)" when I commit without using -m.
+  - Next: Learning steel pipe sizes and Markdown.

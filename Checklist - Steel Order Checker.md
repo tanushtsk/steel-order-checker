@@ -223,19 +223,16 @@ Amending rewrites a commit, so only amend commits you haven't pushed.
 
 ## Phase 0: Assumptions (questions on hold)
 
-You can't ask your father anything more, so don't wait on answers. Decide each question yourself, write it down as an **assumption**, and move on. The interview facts in `CLAUDE.md` are your only real evidence. Everything here is an assumption and must be labelled that way in the README.
-
 Being clear about assumptions is a strength in interviews. "I didn't have access to the real product table, so I assumed X and designed it so X is easy to change" is a good answer.
 
 ### Dev log for phase 0
 
-- [ ] **Start the dev log now**, from the first session. Research and decisions are real work, and an entry like "chose wall thickness as the confusable field because of the 3.5 kg vs 4 kg story" shows your reasoning better than code does.
-- [ ] **Commit it to GitHub**, like everything else. It's already in the repo from G7, and it's part of what makes the project credible.
-- [ ] **Keep entries short** (the 4-line format). Put the details elsewhere:
+- [x] **Start the dev log now**, from the first session. Research and decisions are real work, and an entry like "chose wall thickness as the confusable field because of the 3.5 kg vs 4 kg story" shows your reasoning better than code does.
+- [x] **Commit it to GitHub**, like everything else. It's already in the repo from G7, and it's part of what makes the project credible.
+- [x] **Keep entries short** (the 4-line format). Put the details elsewhere:
   - decisions go in the README's **Assumptions** section
   - sources (chart links) go in the README too, or in `docs/research.md` if the list gets long
-- [ ] **Never put in the dev log:** the company's name, customer details, real prices, API keys, or error output that contains a key. Refer to your father as "the sales manager (my father)".
-- [ ] Commit at the end of each phase 0 session, for example `Record product table assumptions in README`, then push.
+- [x] Commit at the end of each phase 0 session, for example `Record product table assumptions in README`, then push.
 
 Example entry:
 ```
