@@ -252,22 +252,22 @@ Example entry:
 
 ### Research (about 30-45 minutes)
 
-- [ ] Look up a few public steel pipe dimension and weight charts (outer diameter, wall thickness, weight per metre). Use them so your fake products have realistic dimension and weight combinations.
-- [ ] Note the chart's units and how weight relates to diameter and wall thickness.
-- [ ] Use dimensions and weights only. Don't copy any company's price list or product codes.
-- [ ] Write down where you looked, so the README can cite it.
+- [x] Look up a few public steel pipe dimension and weight charts (outer diameter, wall thickness, weight per metre). Use them so your fake products have realistic dimension and weight combinations.
+- [x] Note the chart's units and how weight relates to diameter and wall thickness.
+- [x] Use dimensions and weights only. Don't copy any company's price list or product codes.
+- [x] Write down where you looked, so the README can cite it.
 
 ### Make each decision and write it down
 
 Write each one into the **"Assumptions"** section in `README.md`, with one line on why.
 
-- [ ] **Product family:** start with one (pipes is the natural choice from the interview).
-- [ ] **Product table fields and units:** for example, outer diameter, wall thickness, length, grade, weight per piece. mm or inches?
-- [ ] **Which items get confused:** pick the patterns your fake table will include (for example, same outer diameter with different wall thickness, which matches the 3.5 kg vs 4 kg story).
+- [x] **Product family:** start with one (pipes is the natural choice from the interview).
+- [x] **Product table fields and units:** for example, outer diameter, wall thickness, length, grade, weight per piece. mm or inches?
+- [x] **Which items get confused:** pick the patterns your fake table will include (for example, same outer diameter with different wall thickness, which matches the 3.5 kg vs 4 kg story).
 - [ ] **How customers phrase vague requests:** decide what "2 inch pipe" means in your system. Which exact dimensions could it point to, and which field(s) do you search?
-- [ ] **Order units:** do customers order in tonnes, pieces or both? Supporting both makes the quantity check more interesting, but only if you have time.
+- [x] **Order units:** do customers order in tonnes, pieces or both? Supporting both makes the quantity check more interesting, but only if you have time.
 - [ ] **Minimum price:** per tonne or per piece, and in what currency (made-up numbers only).
-- [ ] **Who can approve a held order:** for now, "anyone other than the person who entered it", as `CLAUDE.md` already says.
+- [x] **Who can approve a held order:** for now, "anyone other than the person who entered it", as `CLAUDE.md` already says.
 
 ### Sample invoice (only if it arrives)
 
@@ -293,32 +293,32 @@ Run these in PowerShell from `C:\Users\91750\MySecondBrain\Personal\Project_Wint
 
 ### 1.1 Tools
 
-- [ ] Check Python: `python --version`
+- [x] Check Python: `python --version`
   - **Check:** 3.11 or newer. 3.12 is a safe choice.
   - If it opens the Microsoft Store, install from python.org and tick **"Add python.exe to PATH"**. Then open a **new** terminal and check again.
-- [ ] Editor: in VS Code, install the **Python** extension from Microsoft.
+- [x] Editor: in VS Code, install the **Python** extension from Microsoft.
 
 ### 1.2 Virtual environment
 
-- [ ] `python -m venv .venv`
-- [ ] `.venv\Scripts\Activate.ps1`
+- [x] `python -m venv .venv`
+- [x] `.venv\Scripts\Activate.ps1`
   - If it says "running scripts is disabled", run `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` once, then activate again.
-- [ ] **Check:** the prompt starts with `(.venv)`, and `python -c "import sys; print(sys.prefix)"` prints a path ending in `.venv`.
-- [ ] **Check:** `git status` does **not** list `.venv`. If it does, fix `.gitignore` before going on.
-- [ ] In VS Code: Ctrl+Shift+P → "Python: Select Interpreter" → choose the one in `.venv`.
-- [ ] **Understand it:** be able to say in one sentence why a venv exists. You may get asked in an interview.
+- [x] **Check:** the prompt starts with `(.venv)`, and `python -c "import sys; print(sys.prefix)"` prints a path ending in `.venv`.
+- [x] **Check:** `git status` does **not** list `.venv`. If it does, fix `.gitignore` before going on.
+- [x] In VS Code: Ctrl+Shift+P → "Python: Select Interpreter" → choose the one in `.venv`.
+- [x] **Understand it:** be able to say in one sentence why a venv exists. You may get asked in an interview.
 
 ### 1.3 Packages
 
-- [ ] `python -m pip install --upgrade pip`
-- [ ] `pip install pytest`
-- [ ] `pip freeze > requirements.txt`
-- [ ] **Check:** `pytest --version` prints a version, and `requirements.txt` lists pytest.
-- [ ] Don't install Streamlit or AI libraries yet. Add each package in the phase that needs it, and update `requirements.txt` when you do.
+- [x] `python -m pip install --upgrade pip`
+- [x] `pip install pytest`
+- [x] `pip freeze > requirements.txt`
+- [x] **Check:** `pytest --version` prints a version, and `requirements.txt` lists pytest.
+- [x] Don't install Streamlit or AI libraries yet. Add each package in the phase that needs it, and update `requirements.txt` when you do.
 
 ### 1.4 Project layout
 
-- [ ] Add the code files so the folder looks like this:
+- [x] Add the code files so the folder looks like this:
   ```
   Project_Winter2026/
   ├── checks.py
@@ -330,20 +330,20 @@ Run these in PowerShell from `C:\Users\91750\MySecondBrain\Personal\Project_Wint
   ├── .gitignore
   └── CLAUDE.md
   ```
-- [ ] Leave `checks.py` and `test_checks.py` empty. You'll fill them in phase 3.
-- [ ] Optional, for Obsidian: Settings → Files and links → Excluded files, add `__pycache__` and `.pytest_cache`. Obsidian already hides `.venv` because it starts with a dot.
+- [x] Leave `checks.py` and `test_checks.py` empty. You'll fill them in phase 3.
+- [x] Optional, for Obsidian: Settings → Files and links → Excluded files, add `__pycache__` and `.pytest_cache`. Obsidian already hides `.venv` because it starts with a dot.
 
 ### 1.5 Check pytest runs
 
-- [ ] Run `pytest`.
-- [ ] **Check:** it says "no tests ran". That's correct for now.
+- [x] Run `pytest`.
+- [x] **Check:** it says "no tests ran". That's correct for now.
 - [ ] Later, when the first real test imports from `checks.py`, you might get `ModuleNotFoundError`. Work out why before asking. See the pytest docs page "pytest import mechanisms and sys.path/PYTHONPATH".
 
 ### 1.6 Commit and push
 
-- [ ] `git status`: expect `requirements.txt`, `checks.py`, `tests/`. No `.venv`, no `__pycache__`.
-- [ ] `git add requirements.txt checks.py tests/test_checks.py`
-- [ ] `git commit -m "Set up Python: venv, pytest, empty checks module"`
+- [x] `git status`: expect `requirements.txt`, `checks.py`, `tests/`. No `.venv`, no `__pycache__`.
+- [x] `git add requirements.txt checks.py tests/test_checks.py`
+- [x] `git commit -m "Set up Python: venv, pytest, empty checks module"`
 - [ ] `git push`
 - [ ] Add a dev log entry, commit it and push.
 
