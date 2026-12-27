@@ -313,6 +313,7 @@ Run these in PowerShell from `C:\Users\91750\MySecondBrain\Personal\Project_Wint
 - [x] `python -m pip install --upgrade pip`
 - [x] `pip install pytest`
 - [x] `pip freeze > requirements.txt`
+- [ ] **Fix the encoding:** in Windows PowerShell 5.1, `>` saves files as UTF-16, which GitHub and some tools can't read. Rewrite it as plain text: `pip freeze | Set-Content -Encoding ascii requirements.txt`. **Check:** open it on GitHub after pushing and you see readable lines. Use this command from now on, whenever you add a package.
 - [x] **Check:** `pytest --version` prints a version, and `requirements.txt` lists pytest.
 - [x] Don't install Streamlit or AI libraries yet. Add each package in the phase that needs it, and update `requirements.txt` when you do.
 
@@ -344,8 +345,8 @@ Run these in PowerShell from `C:\Users\91750\MySecondBrain\Personal\Project_Wint
 - [x] `git status`: expect `requirements.txt`, `checks.py`, `tests/`. No `.venv`, no `__pycache__`.
 - [x] `git add requirements.txt checks.py tests/test_checks.py`
 - [x] `git commit -m "Set up Python: venv, pytest, empty checks module"`
-- [ ] `git push`
-- [ ] Add a dev log entry, commit it and push.
+- [x] `git push`
+- [x] Add a dev log entry, commit it and push.
 
 **You're done with phase 1 when** `pytest` runs, the new files are on GitHub, and `git status` is clean.
 
@@ -365,30 +366,30 @@ No code yet. Decisions here are cheap to change. Once code and tests depend on t
 
 ### 2.1 Problem in your own words
 
-- [ ] Write 3 sentences: who the user is, what goes wrong, and what your system does about it. This becomes the README introduction and your interview answer.
+- [x] Write 3 sentences: who the user is, what goes wrong, and what your system does about it. This becomes the README introduction and your interview answer.
 
 ### 2.2 Product table
 
-- [ ] List every field one product needs, using your assumptions from phase 0. Think about:
+- [x] List every field one product needs, using your assumptions from phase 0. Think about:
   - a product code (unique, so a customer can reply with it)
   - product family (pipe, for now)
   - each dimension as its **own field**, with the unit in the name or noted beside it
   - weight per piece, and its unit
   - minimum price, and whether it's per tonne or per piece
-- [ ] Decide which field uniquely identifies a product.
-- [ ] Write 8-12 **fake** products by hand on paper. Make them confusable on purpose:
+- [x] Decide which field uniquely identifies a product.
+- [x] Write 8-12 **fake** products by hand on paper. Make them confusable on purpose:
   - 2-3 with the same outer diameter but different wall thickness (the 3.5 kg vs 4 kg case)
   - 2 with the same wall thickness but different outer diameter
   - 2 that differ only in length
   - 1-2 with nothing similar, as easy cases
-- [ ] Check the weights against the public charts from phase 0. Rough is enough, but they shouldn't be absurd.
+- [x] Check the weights against the public charts from phase 0. Rough is enough, but they shouldn't be absurd.
 - [ ] **Keep assumptions easy to change:** if a real sample arrives later, you should only need to edit the data, not rewrite the checks. Ask yourself which parts of your design would break if a field were added or a unit changed.
 
 ### 2.3 What the customer asked for (from the message)
 
-- [ ] List the fields the AI will later pull out of a message: product family, dimensions, quantity, quantity unit, price (if mentioned).
-- [ ] **Key decision:** how do you show that a customer *didn't mention* something? A missing dimension is different from a dimension of 0. Your matching depends on this.
-- [ ] For now you'll type this data by hand. The AI replaces the hand-typing in phase 5, so design it as if a machine will fill it in.
+- [x] List the fields the AI will later pull out of a message: product family, dimensions, quantity, quantity unit, price (if mentioned).
+- [x] **Key decision:** how do you show that a customer *didn't mention* something? A missing dimension is different from a dimension of 0. Your matching depends on this.
+- [x] For now you'll type this data by hand. The AI replaces the hand-typing in phase 5, so design it as if a machine will fill it in.
 
 ### 2.4 The entered order
 
