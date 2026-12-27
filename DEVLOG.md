@@ -10,3 +10,9 @@
   - Stuck on / broke: Git add failed because I left out ".md". I used git commit without "-m" and it opened Vim which I couldn't exit.
   - Learned: Git basics, how to commit and push changes. And to press "Esc" to exit typing and ":wq (write quit)" when I commit without using -m.
   - Next: Learning steel pipe sizes and Markdown.
+
+  ## 2026-12-27
+  - Did: Set up python environment.
+  - Stuck on / broke: -
+  - Learned: Why a venv exists and how to set it up.
+  - Next: Starting phase 2.
